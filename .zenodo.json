@@ -1,0 +1,29 @@
+{
+  "title": "Replication Package: Navigating and Orchestrating Web 3.0 Innovation Challenges",
+  "upload_type": "dataset",
+  "description": "Replication data, analysis code, and documentation for the paper published in JETM. Includes on-chain transaction data, governance metrics, NLP analysis pipelines, econometric models, and qualitative coding matrices supporting a mixed-methods study of 12 cross-chain bridge protocols.",
+  "creators": [
+    {
+      "name": "Tran, Dai"
+    }
+  ],
+  "keywords": [
+    "Web 3.0",
+    "cross-chain bridges",
+    "business model innovation",
+    "decentralized governance",
+    "blockchain interoperability"
+  ],
+  "license": {
+    "id": "CC-BY-4.0"
+  },
+  "related_identifiers": [
+    {
+      "identifier": "ENGTEC-D-25-01006",
+      "relation": "isSupplementTo",
+      "scheme": "other"
+    }
+  ],
+  "access_right": "open",
+  "language": "eng"
+}

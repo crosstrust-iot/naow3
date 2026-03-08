@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this dataset or code, please cite it as below."
+type: dataset
+title: "Replication Package: Navigating and Orchestrating Web 3.0 Innovation Challenges"
+authors:
+  - family-names: "Tran"
+    given-names: "Dai"
+repository-code: "https://github.com/crosstrust-iot/naow3"
+url: "https://doi.org/10.5281/zenodo.XXXXXXX"
+date-released: "2025-03-08"
+license: "MIT"
+keywords:
+  - Web 3.0
+  - cross-chain bridges
+  - business model innovation
+  - digital platforms
+  - innovation ecosystems
+  - tokenomics
+  - blockchain interoperability
+  - decentralized governance
+preferred-citation:
+  type: article
+  title: "Navigating and Orchestrating Web 3.0 Innovation Challenges: A Theory of Cross-Chain Ecosystem Strategy"
+  authors:
+    - family-names: "Tran"
+      given-names: "Dai"
+  journal: "Journal of Engineering and Technology Management"
+  year: 2025
